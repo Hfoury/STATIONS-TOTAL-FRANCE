@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:30:33.707295+00:00",
+  "generated_at": "2026-11-30T07:47:11.624101+00:00",
   "source": "OpenStreetMap / Geofabrik (extraits régionaux)",
   "count": 2661,
   "items": [
@@ -11194,8 +11194,8 @@
       "adresse": "",
       "code_postal": "",
       "commune": "",
-      "latitude": 43.4354793,
-      "longitude": 6.7248228,
+      "latitude": 43.43549,
+      "longitude": 6.7248308,
       "horaires": "24/7",
       "osm_url": "https://www.openstreetmap.org/node/300715029"
     },
@@ -12772,18 +12772,6 @@
       "osm_url": "https://www.openstreetmap.org/node/4012475862"
     },
     {
-      "osm_id": "node:7425506044",
-      "nom": "Total Access",
-      "enseigne": "Total Access",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 48.8550349,
-      "longitude": -0.5419269,
-      "horaires": "24/7",
-      "osm_url": "https://www.openstreetmap.org/node/7425506044"
-    },
-    {
       "osm_id": "way:136774607",
       "nom": "Total Access",
       "enseigne": "Total Access",
@@ -13034,6 +13022,18 @@
       "longitude": 1.698127,
       "horaires": "24/7",
       "osm_url": "https://www.openstreetmap.org/node/371820766"
+    },
+    {
+      "osm_id": "node:3304836565",
+      "nom": "Total Access",
+      "enseigne": "Total Access",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 47.9101499,
+      "longitude": 1.8816691,
+      "horaires": "24/7",
+      "osm_url": "https://www.openstreetmap.org/node/3304836565"
     },
     {
       "osm_id": "node:5554207539",
@@ -19058,6 +19058,18 @@
       "longitude": -1.5289034,
       "horaires": "",
       "osm_url": "https://www.openstreetmap.org/node/5901657985"
+    },
+    {
+      "osm_id": "node:7425506044",
+      "nom": "TotalEnergies",
+      "enseigne": "TotalEnergies",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 48.8550349,
+      "longitude": -0.5419269,
+      "horaires": "24/7",
+      "osm_url": "https://www.openstreetmap.org/node/7425506044"
     },
     {
       "osm_id": "node:12780098928",
@@ -26214,7 +26226,7 @@
     {
       "osm_id": "way:80393215",
       "nom": "Relais Malifeu",
-      "enseigne": "Total Access",
+      "enseigne": "TotalEnergies",
       "adresse": "100, Rue de Saint-Brieuc, 35000, Rennes",
       "code_postal": "35000",
       "commune": "Rennes",
@@ -27086,18 +27098,6 @@
       "longitude": 1.8930625,
       "horaires": "24/7",
       "osm_url": "https://www.openstreetmap.org/node/12432984725"
-    },
-    {
-      "osm_id": "node:3304836565",
-      "nom": "Total Access",
-      "enseigne": "Total Access",
-      "adresse": "20, Rue Charles Beauhaire, 45140, Saint-Jean-de-la-Ruelle",
-      "code_postal": "45140",
-      "commune": "Saint-Jean-de-la-Ruelle",
-      "latitude": 47.9101499,
-      "longitude": 1.8816691,
-      "horaires": "24/7",
-      "osm_url": "https://www.openstreetmap.org/node/3304836565"
     },
     {
       "osm_id": "node:6811497475",
