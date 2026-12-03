@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:47:11.624101+00:00",
+  "generated_at": "2026-12-03T09:47:59.645832+00:00",
   "source": "OpenStreetMap / Geofabrik (extraits régionaux)",
   "count": 2661,
   "items": [
@@ -26086,8 +26086,8 @@
       "adresse": "D 62E2, 34280",
       "code_postal": "34280",
       "commune": "",
-      "latitude": 43.5488225,
-      "longitude": 3.9788208750000003,
+      "latitude": 43.54881066,
+      "longitude": 3.9789209400000005,
       "horaires": "24/7",
       "osm_url": "https://www.openstreetmap.org/way/112741451"
     },
