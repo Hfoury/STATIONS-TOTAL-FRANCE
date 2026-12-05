@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:47:59.645832+00:00",
+  "generated_at": "2026-12-05T07:14:09.900540+00:00",
   "source": "OpenStreetMap / Geofabrik (extraits régionaux)",
   "count": 2661,
   "items": [
@@ -278,18 +278,6 @@
       "longitude": 1.5648007,
       "horaires": "",
       "osm_url": "https://www.openstreetmap.org/node/3707995254"
-    },
-    {
-      "osm_id": "node:4318691182",
-      "nom": "Elan",
-      "enseigne": "TotalEnergies",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 43.6490172,
-      "longitude": 1.4842046,
-      "horaires": "24/7",
-      "osm_url": "https://www.openstreetmap.org/node/4318691182"
     },
     {
       "osm_id": "node:1780492405",
@@ -4538,18 +4526,6 @@
       "longitude": 0.05421111428571428,
       "horaires": "24/7",
       "osm_url": "https://www.openstreetmap.org/way/156632089"
-    },
-    {
-      "osm_id": "way:499965742",
-      "nom": "Total",
-      "enseigne": "TotalEnergies",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 49.0384031,
-      "longitude": -1.4461996400000001,
-      "horaires": "24/7",
-      "osm_url": "https://www.openstreetmap.org/way/499965742"
     },
     {
       "osm_id": "way:694817213",
@@ -10106,18 +10082,6 @@
       "longitude": 0.0521606,
       "horaires": "",
       "osm_url": "https://www.openstreetmap.org/node/1768496467"
-    },
-    {
-      "osm_id": "node:1769323878",
-      "nom": "Total",
-      "enseigne": "TotalEnergies",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 47.0506788,
-      "longitude": -1.5089163,
-      "horaires": "Mo-Fr 06:30-19:30; Sa 08:00-18:00; Su 09:00-12:00",
-      "osm_url": "https://www.openstreetmap.org/node/1769323878"
     },
     {
       "osm_id": "node:1809945170",
@@ -19144,6 +19108,18 @@
       "osm_url": "https://www.openstreetmap.org/way/329080389"
     },
     {
+      "osm_id": "way:499965742",
+      "nom": "TotalEnergies",
+      "enseigne": "TotalEnergies",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 49.0384031,
+      "longitude": -1.4461996400000001,
+      "horaires": "24/7",
+      "osm_url": "https://www.openstreetmap.org/way/499965742"
+    },
+    {
       "osm_id": "node:32565249",
       "nom": "TotalEnergies",
       "enseigne": "TotalEnergies",
@@ -25756,6 +25732,18 @@
       "osm_url": "https://www.openstreetmap.org/way/76332901"
     },
     {
+      "osm_id": "node:4318691182",
+      "nom": "TotalEnergies",
+      "enseigne": "TotalEnergies",
+      "adresse": "Avenue de Bayonne, 31240, L'Union",
+      "code_postal": "31240",
+      "commune": "L'Union",
+      "latitude": 43.6490172,
+      "longitude": 1.4842046,
+      "horaires": "24/7",
+      "osm_url": "https://www.openstreetmap.org/node/4318691182"
+    },
+    {
       "osm_id": "node:7588684694",
       "nom": "Total Access",
       "enseigne": "Total Access",
@@ -26656,6 +26644,18 @@
       "osm_url": "https://www.openstreetmap.org/way/787158924"
     },
     {
+      "osm_id": "node:14452144189",
+      "nom": "Total",
+      "enseigne": "TotalEnergies",
+      "adresse": "22, Avenue de la Folatière, 38480, Le Pont-de-Beauvoisin",
+      "code_postal": "38480",
+      "commune": "Le Pont-de-Beauvoisin",
+      "latitude": 45.5364156,
+      "longitude": 5.6611596,
+      "horaires": "",
+      "osm_url": "https://www.openstreetmap.org/node/14452144189"
+    },
+    {
       "osm_id": "node:25211739",
       "nom": "Total Access",
       "enseigne": "Total Access",
@@ -26798,18 +26798,6 @@
       "longitude": -0.5059807,
       "horaires": "24/7",
       "osm_url": "https://www.openstreetmap.org/node/3426362854"
-    },
-    {
-      "osm_id": "way:1244862453",
-      "nom": "TotalEnergies",
-      "enseigne": "TotalEnergies",
-      "adresse": "1201, Avenue de la Plage, 40600, Biscarrosse",
-      "code_postal": "40600",
-      "commune": "Biscarrosse",
-      "latitude": 44.44138102857143,
-      "longitude": -1.2415101285714287,
-      "horaires": "",
-      "osm_url": "https://www.openstreetmap.org/way/1244862453"
     },
     {
       "osm_id": "node:5050599657",
@@ -26990,6 +26978,18 @@
       "longitude": -1.7615086,
       "horaires": "",
       "osm_url": "https://www.openstreetmap.org/node/13766251739"
+    },
+    {
+      "osm_id": "node:1769323878",
+      "nom": "TotalEnergies",
+      "enseigne": "TotalEnergies",
+      "adresse": "22, Avenue de la Vendée, 44140, Geneston",
+      "code_postal": "44140",
+      "commune": "Geneston",
+      "latitude": 47.0506712,
+      "longitude": -1.5089783,
+      "horaires": "Mo-Fr 06:30-19:30; Sa 08:00-18:00; Su 09:00-12:00",
+      "osm_url": "https://www.openstreetmap.org/node/1769323878"
     },
     {
       "osm_id": "node:5568614882",
