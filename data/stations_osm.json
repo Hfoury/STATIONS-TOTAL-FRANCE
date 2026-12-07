@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:14:09.900540+00:00",
+  "generated_at": "2026-12-07T07:29:07.021880+00:00",
   "source": "OpenStreetMap / Geofabrik (extraits régionaux)",
   "count": 2661,
   "items": [
@@ -10675,7 +10675,7 @@
       "osm_id": "node:5001319851",
       "nom": "Total",
       "enseigne": "TotalEnergies",
-      "adresse": "",
+      "adresse": "90, Rue Charles de Gaulle",
       "code_postal": "",
       "commune": "",
       "latitude": 49.9871728,
