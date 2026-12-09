@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T07:29:07.021880+00:00",
+  "generated_at": "2026-12-09T07:58:03.201259+00:00",
   "source": "OpenStreetMap / Geofabrik (extraits régionaux)",
-  "count": 2661,
+  "count": 2663,
   "items": [
     {
       "osm_id": "node:6524990180",
@@ -3830,18 +3830,6 @@
       "longitude": 3.0698402,
       "horaires": "24/7",
       "osm_url": "https://www.openstreetmap.org/node/847508107"
-    },
-    {
-      "osm_id": "node:1787189226",
-      "nom": "Total",
-      "enseigne": "TotalEnergies",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 45.8182105,
-      "longitude": 3.1538897,
-      "horaires": "24/7",
-      "osm_url": "https://www.openstreetmap.org/node/1787189226"
     },
     {
       "osm_id": "node:1841827184",
@@ -18796,6 +18784,18 @@
       "osm_url": "https://www.openstreetmap.org/node/1735182554"
     },
     {
+      "osm_id": "node:1787189226",
+      "nom": "TotalEnergies",
+      "enseigne": "TotalEnergies",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 45.8182105,
+      "longitude": 3.1538897,
+      "horaires": "24/7",
+      "osm_url": "https://www.openstreetmap.org/node/1787189226"
+    },
+    {
       "osm_id": "node:1871621075",
       "nom": "TotalEnergies",
       "enseigne": "TotalEnergies",
@@ -28192,6 +28192,18 @@
       "osm_url": "https://www.openstreetmap.org/node/25209212"
     },
     {
+      "osm_id": "node:25210233",
+      "nom": "Total",
+      "enseigne": "TotalEnergies",
+      "adresse": "64, Avenue du Général-de-Gaulle, 60300, Senlis",
+      "code_postal": "60300",
+      "commune": "Senlis",
+      "latitude": 49.2083632,
+      "longitude": 2.602346,
+      "horaires": "24/7",
+      "osm_url": "https://www.openstreetmap.org/node/25210233"
+    },
+    {
       "osm_id": "node:25211131",
       "nom": "Relais Ressons Est",
       "enseigne": "TotalEnergies",
@@ -29942,6 +29954,18 @@
       "longitude": 1.0438626,
       "horaires": "24/7",
       "osm_url": "https://www.openstreetmap.org/way/176137172"
+    },
+    {
+      "osm_id": "node:3697289466",
+      "nom": "Total",
+      "enseigne": "TotalEnergies",
+      "adresse": "48, Avenue de Meaux, 77000, Melun",
+      "code_postal": "77000",
+      "commune": "Melun",
+      "latitude": 48.5498128,
+      "longitude": 2.66605,
+      "horaires": "24/7",
+      "osm_url": "https://www.openstreetmap.org/node/3697289466"
     },
     {
       "osm_id": "way:112059216",
