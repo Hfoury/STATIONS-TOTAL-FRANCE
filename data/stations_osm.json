@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T07:58:03.201259+00:00",
+  "generated_at": "2026-12-10T22:26:08.607978+00:00",
   "source": "OpenStreetMap / Geofabrik (extraits régionaux)",
-  "count": 2663,
+  "count": 2664,
   "items": [
     {
       "osm_id": "node:6524990180",
@@ -21856,6 +21856,18 @@
       "osm_url": "https://www.openstreetmap.org/node/8108769275"
     },
     {
+      "osm_id": "node:14473075882",
+      "nom": "TotalEnergies",
+      "enseigne": "TotalEnergies",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 43.6858986,
+      "longitude": 7.2364146,
+      "horaires": "24/7",
+      "osm_url": "https://www.openstreetmap.org/node/14473075882"
+    },
+    {
       "osm_id": "way:66295320",
       "nom": "TotalEnergies",
       "enseigne": "TotalEnergies",
@@ -29680,16 +29692,16 @@
       "osm_url": "https://www.openstreetmap.org/node/4622668991"
     },
     {
-      "osm_id": "way:65361695",
+      "osm_id": "node:14472545186",
       "nom": "Total",
       "enseigne": "TotalEnergies",
       "adresse": "38, Avenue des Canadiens, 76120, Le Grand-Quevilly",
       "code_postal": "76120",
       "commune": "Le Grand-Quevilly",
-      "latitude": 49.40173522857143,
-      "longitude": 1.0645958285714285,
+      "latitude": 49.4017241,
+      "longitude": 1.0646076,
       "horaires": "24/7",
-      "osm_url": "https://www.openstreetmap.org/way/65361695"
+      "osm_url": "https://www.openstreetmap.org/node/14472545186"
     },
     {
       "osm_id": "node:6145934823",
@@ -29719,7 +29731,7 @@
       "osm_id": "way:1552342743",
       "nom": "Total Access",
       "enseigne": "Total Access",
-      "adresse": "76240, Le Mesnil-Esnard",
+      "adresse": "37, Route de Paris, 76240, Le Mesnil-Esnard",
       "code_postal": "76240",
       "commune": "Le Mesnil-Esnard",
       "latitude": 49.4066147,
