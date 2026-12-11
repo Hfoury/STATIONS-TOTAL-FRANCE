@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:26:08.607978+00:00",
+  "generated_at": "2026-12-11T23:01:56.897508+00:00",
   "source": "OpenStreetMap / Geofabrik (extraits régionaux)",
   "count": 2664,
   "items": [
@@ -10262,30 +10262,6 @@
       "longitude": -0.8955655,
       "horaires": "",
       "osm_url": "https://www.openstreetmap.org/node/5568614897"
-    },
-    {
-      "osm_id": "node:5645925420",
-      "nom": "Total",
-      "enseigne": "TotalEnergies",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 48.1975445,
-      "longitude": 0.1689282,
-      "horaires": "24/7",
-      "osm_url": "https://www.openstreetmap.org/node/5645925420"
-    },
-    {
-      "osm_id": "node:5645933122",
-      "nom": "Total",
-      "enseigne": "TotalEnergies",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 48.2184717,
-      "longitude": 0.1302481,
-      "horaires": "24/7",
-      "osm_url": "https://www.openstreetmap.org/node/5645933122"
     },
     {
       "osm_id": "node:5645933123",
@@ -23630,6 +23606,30 @@
       "longitude": 3.1019141,
       "horaires": "24/7",
       "osm_url": "https://www.openstreetmap.org/node/7846966818"
+    },
+    {
+      "osm_id": "node:5645925420",
+      "nom": "Relais TOTAL Maresché",
+      "enseigne": "TotalEnergies",
+      "adresse": "Maresché",
+      "code_postal": "",
+      "commune": "Maresché",
+      "latitude": 48.1975445,
+      "longitude": 0.1689282,
+      "horaires": "24/7",
+      "osm_url": "https://www.openstreetmap.org/node/5645925420"
+    },
+    {
+      "osm_id": "node:5645933122",
+      "nom": "Total",
+      "enseigne": "TotalEnergies",
+      "adresse": "45, Rue du Mans, Maresché",
+      "code_postal": "",
+      "commune": "Maresché",
+      "latitude": 48.2184717,
+      "longitude": 0.1302481,
+      "horaires": "24/7",
+      "osm_url": "https://www.openstreetmap.org/node/5645933122"
     },
     {
       "osm_id": "node:13680977245",
