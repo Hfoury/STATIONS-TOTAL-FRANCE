@@ -14,16 +14,65 @@ concurrency:
   group: stations-osm
   cancel-in-progress: false
 jobs:
-  discover:
+  # Les 22 régions travaillent en même temps (avant : l'une après l'autre, plus de 3 h, arrêt forcé par GitHub).
+  region:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        region:
+          - alsace
+          - aquitaine
+          - auvergne
+          - basse-normandie
+          - bourgogne
+          - bretagne
+          - centre
+          - champagne-ardenne
+          - corse
+          - franche-comte
+          - haute-normandie
+          - ile-de-france
+          - languedoc-roussillon
+          - limousin
+          - lorraine
+          - midi-pyrenees
+          - nord-pas-de-calais
+          - pays-de-la-loire
+          - picardie
+          - poitou-charentes
+          - provence-alpes-cote-d-azur
+          - rhone-alpes
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: python scripts/update_stations_geofabrik.py
+      - run: python scripts/update_stations_geofabrik.py --region ${{ matrix.region }} --out ${{ matrix.region }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: region-${{ matrix.region }}
+          path: ${{ matrix.region }}.json
+          retention-days: 2
+  # Rassemble les 22 régions ; s'il en manque une, rien n'est publié et les anciennes données restent.
+  discover:
+    needs: region
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          path: regions
+          pattern: region-*
+      - run: python scripts/update_stations_geofabrik.py --merge regions
       - name: Publier le référentiel
         run: |
           git config user.name "github-actions[bot]"

@@ -1,5 +1,6 @@
 import json
 import re
+import sys
 import tempfile
 import time
 from datetime import datetime, timezone
@@ -134,18 +135,17 @@ def download(url, path):
                 temporary_path.unlink()
             raise
 
-def main():
-    unique = {}
+def collect_region(region):
+    """Télécharge et lit une seule région ; renvoie ses stations candidates."""
     with tempfile.TemporaryDirectory() as temp:
-        for index, region in enumerate(REGIONS, 1):
-            print(f"=== {index}/{len(REGIONS)} {region} ===", flush=True)
-            path = Path(temp) / f"{region}.osm.pbf"
-            download(f"{BASE}/{region}-latest.osm.pbf", path)
-            handler = StationHandler()
-            handler.apply_file(str(path), locations=True)
-            unique.update(handler.items)
-            print(f"{region}: {len(handler.items)} stations candidates; cumul {len(unique)}", flush=True)
-            path.unlink()
+        path = Path(temp) / f"{region}.osm.pbf"
+        download(f"{BASE}/{region}-latest.osm.pbf", path)
+        handler = StationHandler()
+        handler.apply_file(str(path), locations=True)
+        print(f"{region}: {len(handler.items)} stations candidates", flush=True)
+        return handler.items
+
+def publish(unique):
     rows = sorted(unique.values(), key=lambda x: (x["code_postal"], x["commune"], x["nom"]))
     if len(rows) < 500:
         raise RuntimeError(f"Collecte incomplète ou anormale ({len(rows)} stations) : anciennes données conservées")
@@ -158,6 +158,36 @@ def main():
     target = DATA / "stations_osm.json"
     target.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"PUBLICATION PRÊTE: {len(rows)} stations candidates Total / Total Access", flush=True)
+
+def main():
+    # --region X --out fichier.json : une seule région (les 22 tournent en même temps sur GitHub)
+    # --merge dossier : rassemble les 22 fichiers et prépare la publication
+    # sans argument : tout, l'une après l'autre (usage local)
+    args = sys.argv[1:]
+    if args[:1] == ["--region"]:
+        region, out = args[1], Path(args[3] if len(args) > 3 else f"{args[1]}.json")
+        if region not in REGIONS:
+            raise SystemExit(f"Région inconnue : {region}")
+        out.write_text(json.dumps(collect_region(region), ensure_ascii=False), encoding="utf-8")
+        return
+    if args[:1] == ["--merge"]:
+        folder = Path(args[1])
+        unique, missing = {}, []
+        for region in REGIONS:
+            files = list(folder.rglob(f"{region}.json"))
+            if not files:
+                missing.append(region)
+                continue
+            unique.update(json.loads(files[0].read_text(encoding="utf-8")))
+        if missing:
+            raise RuntimeError(f"Régions manquantes : {', '.join(missing)} ; anciennes données conservées")
+        publish(unique)
+        return
+    unique = {}
+    for index, region in enumerate(REGIONS, 1):
+        print(f"=== {index}/{len(REGIONS)} {region} ===", flush=True)
+        unique.update(collect_region(region))
+    publish(unique)
 
 if __name__ == "__main__":
     main()
