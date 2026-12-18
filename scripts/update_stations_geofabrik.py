@@ -152,7 +152,8 @@ def collect_region(region):
             download(f"{BASE}/{region}-latest.osm.pbf", path)
         except Exception as error:
             print(f"Geofabrik indisponible pour {region} ({error}) ; essai sur le miroir openstreetmap.fr", flush=True)
-            download(f"{MIRROR}/{region}-latest.osm.pbf", path)
+            # openstreetmap.fr écrit les noms de régions avec « _ » (champagne_ardenne)
+            download(f"{MIRROR}/{region.replace('-', '_')}-latest.osm.pbf", path)
         handler = StationHandler()
         handler.apply_file(str(path), locations=True)
         print(f"{region}: {len(handler.items)} stations candidates", flush=True)
