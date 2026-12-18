@@ -6,8 +6,15 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
+import socket
+
 import osmium
 import requests
+import urllib3.util.connection as urllib3_connection
+
+# Certaines machines GitHub n'ont pas d'IPv6 : « Network is unreachable » vers Geofabrik.
+# On force l'IPv4 pour tous les téléchargements.
+urllib3_connection.allowed_gai_family = lambda: socket.AF_INET
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
