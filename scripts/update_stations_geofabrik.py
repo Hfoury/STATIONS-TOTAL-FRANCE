@@ -20,6 +20,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 DATA.mkdir(exist_ok=True)
 BASE = "https://download.geofabrik.de/europe/france"
+# Miroir de secours si Geofabrik refuse la connexion (trop de demandes venant de GitHub)
+MIRROR = "https://download.openstreetmap.fr/extracts/europe/france"
 REGIONS = [
     "alsace", "aquitaine", "auvergne", "basse-normandie", "bourgogne",
     "bretagne", "centre", "champagne-ardenne", "corse", "franche-comte",
@@ -146,7 +148,11 @@ def collect_region(region):
     """Télécharge et lit une seule région ; renvoie ses stations candidates."""
     with tempfile.TemporaryDirectory() as temp:
         path = Path(temp) / f"{region}.osm.pbf"
-        download(f"{BASE}/{region}-latest.osm.pbf", path)
+        try:
+            download(f"{BASE}/{region}-latest.osm.pbf", path)
+        except Exception as error:
+            print(f"Geofabrik indisponible pour {region} ({error}) ; essai sur le miroir openstreetmap.fr", flush=True)
+            download(f"{MIRROR}/{region}-latest.osm.pbf", path)
         handler = StationHandler()
         handler.apply_file(str(path), locations=True)
         print(f"{region}: {len(handler.items)} stations candidates", flush=True)
