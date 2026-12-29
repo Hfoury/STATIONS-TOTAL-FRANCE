@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:15:07.690156+00:00",
+  "generated_at": "2026-12-29T13:39:51.669753+00:00",
   "source": "OpenStreetMap / Geofabrik (extraits régionaux)",
   "count": 2660,
   "items": [
@@ -3808,6 +3808,18 @@
       "osm_url": "https://www.openstreetmap.org/node/847508107"
     },
     {
+      "osm_id": "node:1841827184",
+      "nom": "Total",
+      "enseigne": "TotalEnergies",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 45.107656,
+      "longitude": 2.8630034,
+      "horaires": "",
+      "osm_url": "https://www.openstreetmap.org/node/1841827184"
+    },
+    {
       "osm_id": "node:1841850968",
       "nom": "Total",
       "enseigne": "TotalEnergies",
@@ -4010,6 +4022,18 @@
       "longitude": 2.623316,
       "horaires": "",
       "osm_url": "https://www.openstreetmap.org/node/6288787746"
+    },
+    {
+      "osm_id": "node:6760430877",
+      "nom": "Total",
+      "enseigne": "TotalEnergies",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 45.405304,
+      "longitude": 2.5018148,
+      "horaires": "",
+      "osm_url": "https://www.openstreetmap.org/node/6760430877"
     },
     {
       "osm_id": "node:6799875388",
@@ -6964,6 +6988,18 @@
       "osm_url": "https://www.openstreetmap.org/node/471629646"
     },
     {
+      "osm_id": "node:553302185",
+      "nom": "Total",
+      "enseigne": "TotalEnergies",
+      "adresse": "122, Rue du Président Roosevelt",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 48.8996214,
+      "longitude": 2.075343,
+      "horaires": "24/7",
+      "osm_url": "https://www.openstreetmap.org/node/553302185"
+    },
+    {
       "osm_id": "node:581704881",
       "nom": "Total",
       "enseigne": "TotalEnergies",
@@ -8056,6 +8092,18 @@
       "osm_url": "https://www.openstreetmap.org/node/1627197104"
     },
     {
+      "osm_id": "node:1777267118",
+      "nom": "Total",
+      "enseigne": "TotalEnergies",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 45.0223192,
+      "longitude": 1.5206829,
+      "horaires": "24/7",
+      "osm_url": "https://www.openstreetmap.org/node/1777267118"
+    },
+    {
       "osm_id": "node:5174961267",
       "nom": "Total",
       "enseigne": "TotalEnergies",
@@ -8102,18 +8150,6 @@
       "longitude": 1.4117485,
       "horaires": "24/7",
       "osm_url": "https://www.openstreetmap.org/node/5645933131"
-    },
-    {
-      "osm_id": "node:6760430877",
-      "nom": "Total",
-      "enseigne": "TotalEnergies",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 45.405304,
-      "longitude": 2.5018148,
-      "horaires": "",
-      "osm_url": "https://www.openstreetmap.org/node/6760430877"
     },
     {
       "osm_id": "node:13769990683",
@@ -8786,18 +8822,6 @@
       "longitude": 1.5422971,
       "horaires": "24/7",
       "osm_url": "https://www.openstreetmap.org/node/1724253850"
-    },
-    {
-      "osm_id": "node:1777267118",
-      "nom": "Total",
-      "enseigne": "TotalEnergies",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 45.0223192,
-      "longitude": 1.5206829,
-      "horaires": "24/7",
-      "osm_url": "https://www.openstreetmap.org/node/1777267118"
     },
     {
       "osm_id": "node:1799639754",
@@ -10514,6 +10538,18 @@
       "longitude": 2.274693,
       "horaires": "Mo-Fr 07:00-19:30; Sa 09:00-16:45",
       "osm_url": "https://www.openstreetmap.org/node/3772055328"
+    },
+    {
+      "osm_id": "node:3935697648",
+      "nom": "Total",
+      "enseigne": "TotalEnergies",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 49.8958319,
+      "longitude": 3.6259884,
+      "horaires": "",
+      "osm_url": "https://www.openstreetmap.org/node/3935697648"
     },
     {
       "osm_id": "node:4257458349",
@@ -12640,6 +12676,18 @@
       "osm_url": "https://www.openstreetmap.org/way/65730520"
     },
     {
+      "osm_id": "way:429083001",
+      "nom": "Total Access",
+      "enseigne": "Total Access",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 44.7284251,
+      "longitude": 3.8566681000000003,
+      "horaires": "24/7",
+      "osm_url": "https://www.openstreetmap.org/way/429083001"
+    },
+    {
       "osm_id": "node:4012475862",
       "nom": "Total Access",
       "enseigne": "Total Access",
@@ -13838,18 +13886,6 @@
       "longitude": 2.75065942,
       "horaires": "24/7",
       "osm_url": "https://www.openstreetmap.org/way/403541085"
-    },
-    {
-      "osm_id": "way:429083001",
-      "nom": "Total Access",
-      "enseigne": "Total Access",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 44.7284251,
-      "longitude": 3.8566681000000003,
-      "horaires": "24/7",
-      "osm_url": "https://www.openstreetmap.org/way/429083001"
     },
     {
       "osm_id": "way:1008971284",
@@ -18736,6 +18772,30 @@
       "osm_url": "https://www.openstreetmap.org/node/3278387319"
     },
     {
+      "osm_id": "node:4995405354",
+      "nom": "TotalEnergies",
+      "enseigne": "TotalEnergies",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 45.3933651,
+      "longitude": 4.2706832,
+      "horaires": "24/7",
+      "osm_url": "https://www.openstreetmap.org/node/4995405354"
+    },
+    {
+      "osm_id": "node:8075517581",
+      "nom": "TotalEnergies",
+      "enseigne": "TotalEnergies",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 45.2837,
+      "longitude": 4.39677,
+      "horaires": "",
+      "osm_url": "https://www.openstreetmap.org/node/8075517581"
+    },
+    {
       "osm_id": "node:13012211283",
       "nom": "TotalEnergies",
       "enseigne": "TotalEnergies",
@@ -19792,6 +19852,18 @@
       "osm_url": "https://www.openstreetmap.org/node/3654966919"
     },
     {
+      "osm_id": "node:7620671473",
+      "nom": "TotalEnergies",
+      "enseigne": "TotalEnergies",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 46.299183,
+      "longitude": 5.9382586,
+      "horaires": "",
+      "osm_url": "https://www.openstreetmap.org/node/7620671473"
+    },
+    {
       "osm_id": "node:9223554817",
       "nom": "TotalEnergies",
       "enseigne": "TotalEnergies",
@@ -19814,6 +19886,18 @@
       "longitude": 5.3772186,
       "horaires": "",
       "osm_url": "https://www.openstreetmap.org/node/11554384612"
+    },
+    {
+      "osm_id": "way:76126648",
+      "nom": "TotalEnergies",
+      "enseigne": "TotalEnergies",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 46.381298199999996,
+      "longitude": 5.34508264,
+      "horaires": "24/7",
+      "osm_url": "https://www.openstreetmap.org/way/76126648"
     },
     {
       "osm_id": "way:90279266",
@@ -22276,18 +22360,6 @@
       "osm_url": "https://www.openstreetmap.org/node/4995405350"
     },
     {
-      "osm_id": "node:4995405354",
-      "nom": "TotalEnergies",
-      "enseigne": "TotalEnergies",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 45.3933651,
-      "longitude": 4.2706832,
-      "horaires": "24/7",
-      "osm_url": "https://www.openstreetmap.org/node/4995405354"
-    },
-    {
       "osm_id": "node:4995405364",
       "nom": "TotalEnergies",
       "enseigne": "TotalEnergies",
@@ -22346,30 +22418,6 @@
       "longitude": 4.0733039,
       "horaires": "24/7",
       "osm_url": "https://www.openstreetmap.org/node/7506609518"
-    },
-    {
-      "osm_id": "node:7620671473",
-      "nom": "TotalEnergies",
-      "enseigne": "TotalEnergies",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 46.299183,
-      "longitude": 5.9382586,
-      "horaires": "",
-      "osm_url": "https://www.openstreetmap.org/node/7620671473"
-    },
-    {
-      "osm_id": "node:8075517581",
-      "nom": "TotalEnergies",
-      "enseigne": "TotalEnergies",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 45.2837,
-      "longitude": 4.39677,
-      "horaires": "",
-      "osm_url": "https://www.openstreetmap.org/node/8075517581"
     },
     {
       "osm_id": "node:9333985876",
@@ -22478,18 +22526,6 @@
       "longitude": 6.625505079999999,
       "horaires": "24/7",
       "osm_url": "https://www.openstreetmap.org/way/68156497"
-    },
-    {
-      "osm_id": "way:76126648",
-      "nom": "TotalEnergies",
-      "enseigne": "TotalEnergies",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 46.381298199999996,
-      "longitude": 5.34508264,
-      "horaires": "24/7",
-      "osm_url": "https://www.openstreetmap.org/way/76126648"
     },
     {
       "osm_id": "way:83943276",
@@ -22780,18 +22816,6 @@
       "osm_url": "https://www.openstreetmap.org/way/109530791"
     },
     {
-      "osm_id": "node:1841827184",
-      "nom": "TotalEnergies - SARL DOLLY",
-      "enseigne": "TotalEnergies",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 45.107656,
-      "longitude": 2.8630034,
-      "horaires": "",
-      "osm_url": "https://www.openstreetmap.org/node/1841827184"
-    },
-    {
       "osm_id": "way:1017227914",
       "nom": "TotalEnergies - Vernet",
       "enseigne": "TotalEnergies",
@@ -23056,6 +23080,18 @@
       "osm_url": "https://www.openstreetmap.org/way/503533481"
     },
     {
+      "osm_id": "node:13072850725",
+      "nom": "TotalEnergies Contact",
+      "enseigne": "TotalEnergies",
+      "adresse": "",
+      "code_postal": "",
+      "commune": "",
+      "latitude": 44.6701913,
+      "longitude": 2.1672373,
+      "horaires": "",
+      "osm_url": "https://www.openstreetmap.org/node/13072850725"
+    },
+    {
       "osm_id": "node:3707995254",
       "nom": "TotalEnergies Contact",
       "enseigne": "TotalEnergies",
@@ -23078,18 +23114,6 @@
       "longitude": 2.365517,
       "horaires": "24/7",
       "osm_url": "https://www.openstreetmap.org/node/6145934827"
-    },
-    {
-      "osm_id": "node:13072850725",
-      "nom": "TotalEnergies Contact",
-      "enseigne": "TotalEnergies",
-      "adresse": "",
-      "code_postal": "",
-      "commune": "",
-      "latitude": 44.6701913,
-      "longitude": 2.1672373,
-      "horaires": "",
-      "osm_url": "https://www.openstreetmap.org/node/13072850725"
     },
     {
       "osm_id": "node:14135157120",
@@ -29578,8 +29602,8 @@
       "adresse": "75013, Paris",
       "code_postal": "75013",
       "commune": "Paris",
-      "latitude": 48.831635261538466,
-      "longitude": 2.3594727769230768,
+      "latitude": 48.83163927142857,
+      "longitude": 2.359470107142857,
       "horaires": "24/7",
       "osm_url": "https://www.openstreetmap.org/way/221071441"
     },
@@ -30244,18 +30268,6 @@
       "osm_url": "https://www.openstreetmap.org/node/553304985"
     },
     {
-      "osm_id": "node:553302185",
-      "nom": "Total",
-      "enseigne": "TotalEnergies",
-      "adresse": "122, Rue du Président Roosevelt, 78100, Saint-Germain-en-Laye",
-      "code_postal": "78100",
-      "commune": "Saint-Germain-en-Laye",
-      "latitude": 48.8996214,
-      "longitude": 2.075343,
-      "horaires": "24/7",
-      "osm_url": "https://www.openstreetmap.org/node/553302185"
-    },
-    {
       "osm_id": "node:4951449782",
       "nom": "TotalEnergies Access - Relais Sommières",
       "enseigne": "TotalEnergies",
@@ -30602,18 +30614,6 @@
       "longitude": 2.3615186,
       "horaires": "Mo-Fr 07:00-21:00; Sa-Su 08:00-20:00",
       "osm_url": "https://www.openstreetmap.org/node/3790435413"
-    },
-    {
-      "osm_id": "node:14519667901",
-      "nom": "Total Energie",
-      "enseigne": "TotalEnergies",
-      "adresse": "115, Route Nationale, 80370",
-      "code_postal": "80370",
-      "commune": "",
-      "latitude": 50.1358795,
-      "longitude": 2.1581287,
-      "horaires": "",
-      "osm_url": "https://www.openstreetmap.org/node/14519667901"
     },
     {
       "osm_id": "node:8190204896",
